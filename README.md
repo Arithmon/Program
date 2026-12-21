@@ -99,6 +99,11 @@ Workshop: *Failure-Driven Verification in Human-AI Mathematics: An Explicit K3 C
 [MATH-AI: The 6th Workshop on Mathematical Reasoning and AI](https://neurips.cc/virtual/2026/loc/atlanta/168465),
 NeurIPS 2026, Atlanta, December 12, 2026 (non-archival).
 
+Essay: *Arithmon: When Does Counting Become Physics?* (2026) asks what separates
+agreement with measurement from explanation, with the dictionary of the founding
+framework as its case ([10.5281/zenodo.25492802](https://doi.org/10.5281/zenodo.25492802),
+[PhilArchive](https://philpapers.org/rec/DELAWD-3)).
+
 ---
 
 <sub>K₇ (formerly GIFT) is the founding framework of the Arithmon program.
