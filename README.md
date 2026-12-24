@@ -101,12 +101,12 @@ NeurIPS 2026, Atlanta, December 12, 2026 (non-archival).
 
 Essay: *Arithmon: When Does Counting Become Physics?* (2026) asks what separates
 agreement with measurement from explanation, with the dictionary of the founding
-framework as its case ([10.5281/zenodo.25492802](https://doi.org/10.5281/zenodo.25492802),
-[PhilArchive](https://philpapers.org/rec/DELAWD-3)).
+framework as its case ([PhilPapers](https://philpapers.org/rec/DELAWD-3),
+[10.5281/zenodo.25492802](https://doi.org/10.5281/zenodo.25492802)).
 Its companion, *1.56 Billion Ways to Predict the Universe?* (2026), counts the
 alternative dictionaries the public archive of that framework permits and what
-they would change ([10.5281/zenodo.25572362](https://doi.org/10.5281/zenodo.25572362),
-[PhilArchive](https://philpapers.org/rec/DELBWU)).
+they would change ([PhilPapers](https://philpapers.org/rec/DELBWU),
+[10.5281/zenodo.25572362](https://doi.org/10.5281/zenodo.25572362)).
 
 ---
 
